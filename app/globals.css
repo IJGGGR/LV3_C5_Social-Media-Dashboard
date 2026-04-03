@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+- Mobile: 375px
+- Desktop: 1440px
+*/
+
+@theme inline {
+  /* background-color: color-mix(in oklab, var(--zs-lite-2) 10%, #fff 90%);
+  background-color: color-mix(in oklab, var(--zs-dark-2) 10%, #000 90%); */
+  --zs-black: oklch(0.0000 0.0000 265.00);
+  --zs-white: oklch(1.0000 0.0000 265.00);
+
+  /* BASE THEME */
+  /* --zs-base-lime-green: hsl(163, 72%, 41%); */
+  /* --zs-base-bright-red: hsl(356, 69%, 56%); */
+  --zs-base-fb: hsl(208, 92%, 53%);
+  --zs-base-tw: hsl(203, 89%, 53%);
+  --zs-base-ig: linear-gradient(90deg, hsl(37, 97%, 70%), hsl(329, 70%, 58%));
+  --zs-base-yt: hsl(348, 97%, 39%);
+  --zs-base-toggle-basic: hsl(230, 22%, 74%);
+  --zs-base-toggle-state: linear-gradient(90deg, hsl(210, 78%, 56%), hsl(146, 68%, 55%));
+
+  /* LITE THEME */
+  --zs-lite-0: hsl(0, 0%, 100%); /* bg btm */
+  --zs-lite-1: hsl(225, 100%, 98%); /* bg top */
+  --zs-lite-2: hsl(227, 47%, 96%); /* card bg */
+  --zs-lite-3: hsl(228, 12%, 44%); /* text */
+  --zs-lite-4: hsl(230, 17%, 14%); /* text */
+
+  /* DARK THEME */
+  --zs-dark-0: hsl(230, 17%, 14%); /* bg btm */
+  --zs-dark-1: hsl(232, 19%, 15%); /* bg top */
+  --zs-dark-2: hsl(228, 28%, 20%); /* card bg */
+  --zs-dark-3: hsl(228, 34%, 66%); /* text */ /* WAS oklch(0.7200 0.0250 280.00), TRY oklch(0.7200 0.0500 280.00) */
+  --zs-dark-4: hsl(0, 0%, 100%); /* text */
+
+  /* COLOR UTILITIES */
+
+  --color-zs-grn: hsl(163, 72%, 41%);
+  --color-zs-red: hsl(356, 69%, 56%);
+
+  --color-zs-lite-bg-top: var(--zs-lite-1); /* WAS oklch(0.9880 0.0000 265.00) */
+  --color-zs-lite-bg-btm: var(--zs-lite-0); /* WAS oklch(1.0000 0.0000 265.00) */
+  --color-zs-dark-bg-top: var(--zs-dark-1); /* WAS oklch(0.2559 0.0247 277.70) */
+  --color-zs-dark-bg-btm: var(--zs-dark-0); /* WAS oklch(0.2445 0.0178 270.59) */
+
+  --color-zs-lite-fg-max: var(--zs-lite-4); /* WAS oklch(0.2445 0.0178 270.59) */
+  --color-zs-lite-fg-min: var(--zs-lite-3); /* WAS oklch(0.5250 0.0250 280.00) */
+  --color-zs-dark-fg-max: var(--zs-dark-4); /* WAS --zs-white */
+  --color-zs-dark-fg-min: var(--zs-dark-3);
+
+  --color-zs-lite-bg-card-basic:  var(--zs-lite-2); /* WAS oklch(0.9639 0.0099 267.36) */
+  --color-zs-lite-bg-card-hover:  color-mix(in hsl, var(--zs-lite-2) 95%, #000 5%); /* WAS oklch(0.9181 0.0177 279.04) */
+  --color-zs-dark-bg-card-basic:  var(--zs-dark-2); /* WAS oklch(0.2951 0.0446 272.68) */
+  --color-zs-dark-bg-card-hover:  color-mix(in hsl, var(--zs-dark-2) 90%, #fff 10%); /* WAS oklch(0.3549 0.0497 272.88) */
+
+  --color-zs-lite-fg-toggle-txt-basic: var(--zs-lite-3); /* WAS oklch(0.6200 0.0300 265.00), OLD oklch(0.6000 0.0250 280.00) */
+  --color-zs-lite-bg-toggle-dip-basic: var(--zs-base-toggle-basic); /* WAS oklch(0.7700 0.0300 265.00), OLD oklch(0.8000 0.0250 280.00) */
+  --color-zs-lite-bg-toggle-nub-basic: ; /* WAS oklch(0.9600 0.0050 265.00) */
+  /* --color-zs-lite-fg-toggle-txt-hover: var(--zs-lite-3); */
+  --color-zs-lite-bg-toggle-dip-hover: var(--zs-base-toggle-state);
+  --color-zs-lite-bg-toggle-nub-hover: ; /* WAS oklch(1.0000 0.0000 265.00) */
+  --color-zs-dark-fg-toggle-txt-basic: var(--zs-dark-3);
+  --color-zs-dark-bg-toggle-dip-basic: var(--zs-base-toggle-state);
+  --color-zs-dark-bg-toggle-nub-basic: ; /* TODO */
+  --color-zs-dark-fg-toggle-txt-hover: var(--zs-dark-4);
+  --color-zs-dark-bg-toggle-dip-hover: var(--zs-base-toggle-state);
+  --color-zs-dark-bg-toggle-nub-hover: ; /* TODO */
+}

@@ -1,0 +1,82 @@
+{
+  "accounts": [
+    {
+      "platform": "Facebook",
+      "username": "@nathanf",
+      "stat": "Followers",
+      "data": 1987,
+      "diff_cnt": 12
+    },
+    {
+      "platform": "Twitter",
+      "username": "@nathanf",
+      "stat": "Followers",
+      "data": 1044,
+      "diff_cnt": 99
+    },
+    {
+      "platform": "Instagram",
+      "username": "@realnathanf",
+      "stat": "Followers",
+      "data": 11734,
+      "diff_cnt": 1099
+    },
+    {
+      "platform": "YouTube",
+      "username": "Nathan F.",
+      "stat": "Subscribers",
+      "data": 8239,
+      "diff_cnt": -144
+    }
+  ],
+  "overview_today": [
+    {
+      "platform": "Facebook",
+      "stat": "Page Views",
+      "data": 87,
+      "diff_pct": 3
+    },
+    {
+      "platform": "Facebook",
+      "stat": "Likes",
+      "data": 52,
+      "diff_pct": -2
+    },
+    {
+      "platform": "Instagram",
+      "stat": "Likes",
+      "data": 5462,
+      "diff_pct": 2257
+    },
+    {
+      "platform": "Instagram",
+      "stat": "Profile Views",
+      "data": 52000,
+      "diff_pct": 1375
+    },
+    {
+      "platform": "Twitter",
+      "stat": "Retweets",
+      "data": 117,
+      "diff_pct": 303
+    },
+    {
+      "platform": "Twitter",
+      "stat": "Likes",
+      "data": 507,
+      "diff_pct": 553
+    },
+    {
+      "platform": "YouTube",
+      "stat": "Likes",
+      "data": 107,
+      "diff_pct": -19
+    },
+    {
+      "platform": "YouTube",
+      "stat": "Total Views",
+      "data": 1407,
+      "diff_pct": -12
+    }
+  ]
+}
