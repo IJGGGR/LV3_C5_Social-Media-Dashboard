@@ -7,13 +7,26 @@ import { Inter } from "next/font/google";
 import { twMerge } from "flowbite-react/helpers/tailwind-merge";
 import { DarkThemeToggle } from "flowbite-react";
 import Trend from "@/lib/components/Trend";
+import { get } from "@/lib/common";
 
 const inter = Inter({ subsets: [ "latin" ] }); // 400, 700
 
 export default function Main() {
   const [ OBJ, setOBJ ] = useState<ApiResponse>(DATA);
 
-  let num = OBJ.accounts.map(v => v.data).reduce((prev, curr) => prev + curr);
+  let num = OBJ.accounts.map(v => v.data).reduce((prev, curr) => (prev + curr), 0);
+
+  useEffect(() => {
+    (async () => {
+      console.log("obj get");
+
+      const res = await get<ApiResponse>("dashboard");
+      if (res == null) return;
+      setOBJ(res);
+
+      console.log("obj set");
+    })();
+  }, [])
 
   function cbStripe(str: string) {
     switch (str.toLowerCase()) {

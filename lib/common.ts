@@ -1,7 +1,7 @@
 
-export const API_URL = "https://a.bc";
+export const API_URL = "https://csa-2526-ig-api-socialmediadashboard-fxe9fmd0bqb8g7hc.westus3-01.azurewebsites.net/api/";
 
-async function get<T>(str: string): Promise<T | null> {
+export async function get<T>(str: string): Promise<T | null> {
   try {
     const res = await fetch(`${API_URL}/${str}`);
 
